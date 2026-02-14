@@ -48,3 +48,6 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+// 运行以下命令创建 Android 和 iOS 版本，然后将其提交到应用商店。
+npx eas-cli@latest build --platform all --auto-submit
